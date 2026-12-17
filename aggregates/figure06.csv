@@ -1,0 +1,4 @@
+model,n,same_P,same_Q,cross_P,cross_Q
+9B,84,69,34,39,69
+27B,84,80,50,50,78
+GLM,84,66,29,31,61

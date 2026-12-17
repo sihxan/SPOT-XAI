@@ -1,0 +1,4 @@
+model,edit_n,A_nat,B_nat,R_nat,foreign_n,R_correct,X_correct,Xc_correct
+Qwen3.5-9B,92,1.432,1.039,0.055,84,43,6,38
+Qwen3.5-27B,92,1.188,0.872,0.134,84,58,18,57
+GLM-4.1V-9B,92,2.467,1.714,0.094,84,36,10,30

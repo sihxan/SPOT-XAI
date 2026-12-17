@@ -1,0 +1,13 @@
+contrast,model,sample,estimate,lo,hi,unit,holm_p,note
+person_vs_silhouette,9B,12 drives,2.38,1.88,2.88,nat,,toward pedestrian
+person_vs_silhouette,Qwen2.5-VL-7B,12 drives,2.19,1.90,2.48,nat,,toward pedestrian
+person_removed,9B,45 pairs,22.2,11.1,35.6,pp,,initial estimates before timestamp correction (car 36 vs 26)
+person_transferred,9B,45 pairs,35.6,22.2,51.1,pp,,initial estimates before timestamp correction (pedestrian 19 vs 3)
+position_only,9B,209 targets,2.71,2.39,3.04,nat,,Ectx 28.7%
+outline_position,9B,209 targets,1.03,0.92,1.15,nat,,intermediate
+outline_timestamp,9B,209 targets,0.20,0.10,0.31,nat,,Ectx 5.7%
+ignore_other_times,9B,209 targets,0.03,-0.08,0.15,nat,,exploratory
+change_KO,9B,209 targets,-2.51,-2.85,-2.17,nat,0.002,Q0 vs position only
+change_Ectx,9B,209 targets,-23.0,-29.5,-16.5,pp,0.002,Q0 vs position only
+change_deletion,9B,100 small targets,0.357,0.180,0.549,nat,0.002,negative control failed
+residual_error,9B,100 vs 49,5.0,-1.7,11.2,pp,0.128,small minus large

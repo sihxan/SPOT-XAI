@@ -1,0 +1,5 @@
+dataset,model,setting,n,S,T,net_count,tau_EP_nat
+BDD,27B,J,30,29,29,0,1.40
+BDD,GLM,J,30,25,3,22,6.93
+JAAD,27B,E,64,58,40,18,2.17
+JAAD,27B,J,64,64,60,4,2.87

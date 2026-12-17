@@ -1,0 +1,7 @@
+model,base,layer,intervention,best,gained,lost,last_layer,last_post
+Qwen3.5-9B,303,31,post-attn,376,150,77,31,376
+Qwen2.5-VL-7B,204,27,attn-in,309,160,55,27,240
+LLaVA-Video-7B,251,19,attn-in,290,76,37,27,223
+InternVL2.5-8B,197,0,attn-in,236,140,101,31,123
+InternVL3.5-8B,183,33,post-attn,241,76,18,35,193
+Qwen3.8-27B,336,63,attn-in,363,51,24,63,297

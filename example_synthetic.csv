@@ -1,0 +1,13 @@
+panel,unit,event,cluster,arm,value
+toy,nat,1,a,same_P,2
+toy,nat,1,a,same_Q,0
+toy,nat,1,a,cross_P,-1
+toy,nat,1,a,cross_Q,1
+toy,nat,2,a,same_P,1
+toy,nat,2,a,same_Q,0
+toy,nat,2,a,cross_P,0
+toy,nat,2,a,cross_Q,1
+toy,nat,3,b,same_P,0
+toy,nat,3,b,same_Q,0
+toy,nat,3,b,cross_P,0
+toy,nat,3,b,cross_Q,0

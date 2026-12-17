@@ -1,0 +1,5 @@
+model,dataset,q0_pp,outline_pp,outline_pp_lo,outline_pp_hi,change_pp,change_pp_lo,change_pp_hi,q0_nat,outline_nat,outline_nat_lo,outline_nat_hi,change_nat,change_nat_lo,change_nat_hi
+Qwen2.5-VL-7B,BDD,31.6,37.9,25.0,51.1,6.3,-3.1,15.8,1.777,2.487,1.934,3.055,0.710,0.489,0.933
+Qwen2.5-VL-7B,JAAD,39.9,33.3,21.7,44.9,-6.5,-15.9,2.9,1.348,2.110,1.686,2.533,0.762,0.562,0.966
+LLaVA-Video-7B,BDD,-1.1,7.4,2.1,13.8,8.4,1.0,18.1,-0.021,-0.040,-0.108,0.025,-0.018,-0.129,0.088
+LLaVA-Video-7B,JAAD,0.0,0.0,-7.2,6.5,0.0,-10.1,10.1,-0.007,0.026,-0.017,0.070,0.033,-0.032,0.100

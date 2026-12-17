@@ -1,0 +1,8 @@
+checkpoint,revision_prefix,width,height,frames_per_group,rows_per_group,rows_per_clip
+Qwen3.5-9B,c20223623576,1152,640,2,720,11520
+Qwen3.5-27B,81a287ca484a,1152,640,2,720,11520
+Qwen2.5-VL-7B-Instruct,cc594898137f,1148,644,2,943,15088
+Qwen2.5-VL-72B-Instruct,89c86200743e,1148,644,2,943,15088
+GLM-4.1V-9B-Thinking,3c1471e51dc8,1148,644,2,943,15088
+Gemma 4 12B IT,43c9d014b231,1056,576,1,264,8448
+LLaVA-Video-7B-Qwen2,013210b3aff8,384,384,1,210,6720

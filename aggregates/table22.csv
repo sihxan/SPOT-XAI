@@ -1,0 +1,4 @@
+sample,total,reader_pass,errors_among_passes
+VisDrone,51,12,9
+BDD cars,26,12,0
+BDD pedestrians,22,4,4

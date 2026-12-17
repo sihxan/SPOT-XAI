@@ -1,0 +1,4 @@
+model,SAME_copy,SAME_copy_lo,SAME_copy_hi,CROSS_copy,CROSS_copy_lo,CROSS_copy_hi,diff_nat,diff_nat_lo,diff_nat_hi,diff_gen_pp,diff_gen_pp_lo,diff_gen_pp_hi
+9B,1.044,0.567,1.565,0.012,-0.016,0.040,1.032,0.554,1.554,12.9,0.0,25.8
+27B,0.226,-0.077,0.554,-0.027,-0.090,0.023,0.253,-0.046,0.577,-1.6,-9.7,6.5
+GLM,0.113,-0.356,0.612,-0.018,-0.079,0.043,0.131,-0.352,0.648,4.8,-6.5,16.1

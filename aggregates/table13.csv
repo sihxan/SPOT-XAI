@@ -1,0 +1,4 @@
+model,car_nat,car_lo,car_hi,pedestrian_nat,pedestrian_lo,pedestrian_hi,holm_p
+Qwen3.5-9B,0.465,0.355,0.575,0.945,0.240,1.650,0.0056
+Qwen2.5-VL-7B,0.418,0.274,0.562,1.209,0.568,1.849,0.0013
+LLaVA-Video-7B,0.513,0.364,0.662,0.869,0.363,1.374,0.0019

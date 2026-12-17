@@ -1,0 +1,3 @@
+# Offline checks and paired analysis only. Tested with Python 3.11.
+numpy==1.25.1
+Pillow==12.3.0
